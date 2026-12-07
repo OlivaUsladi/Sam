@@ -32,7 +32,9 @@
         <a href="#modules" class="nav__link">Модули</a>
         <a href="#features" class="nav__link">Функции</a>
         <a href="#screens" class="nav__link">Экраны</a>
+        <a href="#specs" class="nav__link">Характеристики</a>
         <a href="#demo" class="nav__link">Видео</a>
+        <a href="#news" class="nav__link">Новости</a>
       </nav>
 
       <div class="header__actions">
@@ -51,7 +53,9 @@
       <a href="#modules" class="mobile-menu__link">Модули</a>
       <a href="#features" class="mobile-menu__link">Функции</a>
       <a href="#screens" class="mobile-menu__link">Экраны</a>
-      <a href="#demo" class="mobile-menu__link">Видео</a>
+      <a href="#specs" class="mobile-menu__link">Характеристики</a>
+        <a href="#demo" class="mobile-menu__link">Видео</a>
+        <a href="#news" class="mobile-menu__link">Новости</a>
       <a href="#demo" class="btn btn--primary" style="margin-top:var(--space-4);text-align:center;">Смотреть демо</a>
     </div>
   </header>
@@ -333,6 +337,27 @@
       </div>
     </section>
 
+    <!-- ===== TECH SPECS ===== -->
+    <section class="specs" id="specs" aria-labelledby="specs-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Технологии</div>
+          <h2 class="section-title" id="specs-title">Технические характеристики</h2>
+          <p class="section-desc">Из чего состоит Sam и на чём он работает.</p>
+        </div>
+        <div class="specs__grid">
+          <div class="spec"><div class="spec__name">Платформа</div><div class="spec__value">Android 11 и новее</div></div>
+          <div class="spec"><div class="spec__name">Мобильное приложение</div><div class="spec__value">Kotlin, Jetpack Compose, архитектура MVVM и Clean Architecture, 34 экрана</div></div>
+          <div class="spec"><div class="spec__name">Работа без интернета</div><div class="spec__value">Локальная база данных Room, синхронизация с сервером при появлении сети</div></div>
+          <div class="spec"><div class="spec__name">Серверная часть</div><div class="spec__value">Java, Spring Boot, REST API (79 конечных точек), авторизация по JWT</div></div>
+          <div class="spec"><div class="spec__name">База данных</div><div class="spec__value">PostgreSQL, 21 таблица</div></div>
+          <div class="spec"><div class="spec__name">Умное меню</div><div class="spec__value">Интеграция с российской языковой моделью ГигаЧат</div></div>
+          <div class="spec"><div class="spec__name">Финансы</div><div class="spec__value">Импорт банковских выписок в формате PDF, теги, лимиты, цели накоплений</div></div>
+          <div class="spec"><div class="spec__name">Безопасность</div><div class="spec__value">Серверы в России, соединение по HTTPS, шифрование персональных данных</div></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== SCREENS (real screenshots) ===== -->
     <section class="screens" id="screens" aria-labelledby="screens-title">
       <div class="container">
@@ -498,6 +523,38 @@
       </div>
     </section>
 
+    <!-- ===== NEWS ===== -->
+    <section class="news" id="news" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Новости</div>
+          <h2 class="section-title" id="news-title">Новости проекта</h2>
+        </div>
+        <div class="news__list">
+          <article class="news-item">
+            <time class="news-item__date">Октябрь 2026</time>
+            <h3 class="news-item__title">Опубликован видеообзор приложения</h3>
+            <p class="news-item__text">Короткое видео о возможностях Sam можно посмотреть в разделе «Видео» на этом сайте.</p>
+          </article>
+          <article class="news-item">
+            <time class="news-item__date">Сентябрь 2026</time>
+            <h3 class="news-item__title">Запущен сайт проекта</h3>
+            <p class="news-item__text">На сайте собраны описание приложения, его модули, технические характеристики и экраны.</p>
+          </article>
+          <article class="news-item">
+            <time class="news-item__date">Июль – август 2026</time>
+            <h3 class="news-item__title">Приложение прошло тестирование</h3>
+            <p class="news-item__text">Приложение проверили с фокус-группой из 12 человек 16–25 лет. По их замечаниям доработаны онбординг, профиль и темы оформления, добавлены офлайн-режим и умное меню.</p>
+          </article>
+          <article class="news-item">
+            <time class="news-item__date">Октябрь 2025</time>
+            <h3 class="news-item__title">Проект получил грант Фонда содействия инновациям</h3>
+            <p class="news-item__text">Sam поддержан по программе «Студенческий стартап». Для реализации проекта создано ООО «Май-Сервис Плюс».</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- ===== FOOTER ===== -->
@@ -521,7 +578,9 @@
         <a href="#modules">Модули</a>
         <a href="#features">Функции</a>
         <a href="#screens">Экраны</a>
+        <a href="#specs">Характеристики</a>
         <a href="#demo">Видео</a>
+        <a href="#news">Новости</a>
       </nav>
     </div>
   </footer>

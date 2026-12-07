@@ -43,8 +43,10 @@ has_cert() {
 }
 
 if has_cert; then
-    echo "[4/6] SSL certificates already exist"
+    echo "[4/6] SSL certificates already exist, renewing if needed..."
     [ -f "$SSL_CONF.off" ] && mv "$SSL_CONF.off" "$SSL_CONF"
+    docker compose up -d nginx
+    docker compose run --rm certbot renew
 else
     echo "[4/6] Getting SSL certificates (HTTP-01 challenge on port 80)..."
 
