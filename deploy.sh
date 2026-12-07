@@ -46,7 +46,7 @@ if has_cert; then
     echo "[4/6] SSL certificates already exist, renewing if needed..."
     [ -f "$SSL_CONF.off" ] && mv "$SSL_CONF.off" "$SSL_CONF"
     docker compose up -d nginx
-    docker compose run --rm certbot renew
+    docker compose run --rm --entrypoint certbot certbot renew
 else
     echo "[4/6] Getting SSL certificates (HTTP-01 challenge on port 80)..."
 
@@ -55,7 +55,7 @@ else
     docker compose up -d nginx
     sleep 3
 
-    docker compose run --rm certbot certonly \
+    docker compose run --rm --entrypoint certbot certbot certonly \
         --webroot \
         --webroot-path=/var/www/certbot \
         -d "$DOMAIN" \
